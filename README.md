@@ -151,3 +151,7 @@ github-dashboard/
 ---
 
 Built with React + Vite · Deployed on Vercel · 2025
+
+## License
+
+The original source code authored by Abhi Jain is licensed under the [MIT License](LICENSE). Third-party dependencies, templates, logos, trademarks, fonts, images and other assets retain their respective licenses and rights; the MIT license does not grant rights to material owned by others. Preserve applicable third-party notices when redistributing.
